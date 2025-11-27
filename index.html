@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bon Hotel Nigeria</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link href="./dist/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <header class="bg-white py-6 shadow flex flex-col items-center">
+      <a href="#home" class="mb-4">
+        <img
+          src="./assets/image/logo_header.png"
+          alt="Logo of Bon Hotels Nigeria"
+          class="h-20"
+        />
+      </a>
+
+      <nav class="flex justify-center font-medium">
+        <ul class="flex gap-12 text-2xl tracking-wide">
+          <li>
+            <a href="#home" class="text-brown hover:text-yellow-600"
+              >Our Hotel</a
+            >
+          </li>
+          <li>
+            <a href="#rooms" class="text-brown hover:text-yellow-600"
+              >Rooms & Rates</a
+            >
+          </li>
+          <li>
+            <a href="#facilities" class="text-brown hover:text-yellow-600"
+              >Facilities</a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="text-brown hover:text-yellow-600"
+              >Contact Us</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section
+        class="w-full h-[90vh] bg-cover bg-center flex flex-col justify-center items-center text-center"
+        style="background-image: url('./assets/image/hero_image.png')"
+      >
+        <h1
+          class="text-4xl md:text-5xl lg:text-6xl tracking-wider text-white mt-40 mb-6"
+        >
+          WELCOME TO BON HOTEL
+        </h1>
+        <p class="text-lg md:text-xl lg:text-2xl text-white mb-8 max-w-2xl">
+          Good people. Good thinking. Good feeling.
+        </p>
+        <a
+          href="#rooms"
+          class="bg-[#DFAA5B] text-white px-24 py-5 mt-16 rounded-xl text-2xl font-bold hover:bg-yellow-700 transition duration-300 inline-block shadow-lg"
+        >
+          EXPLORE
+        </a>
+      </section>
+
+      <section class="container mx-auto py-16 px-4">
+        <h2 class="text-4xl font-medium text-center text-brown mb-12">
+          Facilities
+        </h2>
+        <div
+          class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-8 justify-center text-center"
+        >
+          <div class="p-4">
+            <img
+              src="./assets/image/icon_kitchen.png"
+              alt="Kitchen icon"
+              class="mx-auto"
+            />
+            <h3 class="text-xl text-brown mt-4">Kitchen</h3>
+          </div>
+
+          <div class="p-4">
+            <img
+              src="./assets/image/icon_pool.png"
+              alt="Pool icon"
+              class="mx-auto"
+            />
+            <h3 class="text-xl text-brown mt-4">Pool</h3>
+          </div>
+
+          <div class="p-4">
+            <img
+              src="./assets/image/icon_wifi.png"
+              alt="WiFi icon"
+              class="mx-auto"
+            />
+            <h3 class="text-xl text-brown mt-4">WiFi</h3>
+          </div>
+
+          <div class="p-4">
+            <img
+              src="./assets/image/icon_fitness.png"
+              alt="Fitness icon"
+              class="mx-auto"
+            />
+            <h3 class="text-xl text-brown mt-4">Gym</h3>
+          </div>
+
+          <div class="p-4">
+            <img
+              src="./assets/image/icon_taxi.png"
+              alt="Taxi icon"
+              class="mx-auto"
+            />
+            <h3 class="text-xl text-brown mt-4">Taxi</h3>
+          </div>
+        </div>
+      </section>
+
+      <section class="container mx-auto py-16 px-4">
+        <h2 class="text-4xl font-medium text-center text-brown mb-12">
+          Rooms & Rates
+        </h2>
+        <div class="flex flex-wrap gap-12 justify-center">
+          <div class="w-80 shadow-lg rounded-lg overflow-hidden">
+            <img
+              src="./assets/image/room_standard.png"
+              alt="Standard Room"
+              class="w-full h-48 object-cover"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
