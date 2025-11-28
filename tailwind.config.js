@@ -1,11 +1,9 @@
-const defaultTheme = require("tailwindcss/defaultTheme");
-
 module.exports = {
-  content: ["./index.html", "./src/**/*.{html,js}"],
+  content: ["./*.html", "./src/**/*.{html,js}"],
   theme: {
     extend: {
       fontFamily: {
-        sans: ["Ubuntu", ...defaultTheme.fontFamily.sans],
+        sans: ["Ubuntu"],
       },
       colors: {
         brown: "#957554",

@@ -13,6 +13,7 @@
     />
 
     <link href="./dist/output.css" rel="stylesheet" />
+
   </head>
   <body>
     <header class="bg-white py-6 shadow flex flex-col items-center">
@@ -125,20 +126,154 @@
         </div>
       </section>
 
+      <!-- Nova sessao de Rooms -->
+
       <section class="container mx-auto py-16 px-4">
         <h2 class="text-4xl font-medium text-center text-brown mb-12">
           Rooms & Rates
         </h2>
-        <div class="flex flex-wrap gap-12 justify-center">
-          <div class="w-80 shadow-lg rounded-lg overflow-hidden">
-            <img
-              src="./assets/image/room_standard.png"
-              alt="Standard Room"
-              class="w-full h-48 object-cover"
-            />
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 justify-center"
+        >
+
+        <!-- Card 01-->
+          <div class="shadow-lg rounded-lg overflow-hidden">
+            <div
+              class="w-full h-[90vh] bg-cover bg-center flex flex-col justify-center items-center text-center"
+              style="
+                background-image: url('./assets/image/standard_twin_room.png');
+              "
+              alt="Standard Twin Room"
+            >
+              <p
+                class="text-xs md:text-xl lg:text-2xl text-white mb-4 max-w-2xl"
+              >
+                Standard Twin Room
+              </p>
+              <a
+                href="#"
+                class="bg-[#DFAA5B] text-white px-16 py-3 mt-16 rounded-xl text-2xl hover:bg-yellow-700 transition duration-300 inline-block shadow-lg"
+              >
+                Check Rates
+              </a>
+            </div>
           </div>
+
+          <!-- Card 02-->
+          <div class="shadow-lg rounded-lg overflow-hidden">
+            <div
+              class="w-full h-[90vh] bg-cover bg-center flex flex-col justify-center items-center text-center"
+              style="background-image: url('./assets/image/standard_room.png')"
+              alt="Standard Room"
+            >
+              <p
+                class="text-xs md:text-xl lg:text-2xl text-white mb-4 max-w-2xl"
+              >
+                Standard Room
+              </p>
+              <a
+                href="#"
+                class="bg-[#DFAA5B] text-white px-16 py-3 mt-16 rounded-xl text-2xl hover:bg-yellow-700 transition duration-300 inline-block shadow-lg"
+              >
+                Check Rates
+              </a>
+            </div>
+          </div>
+          <!-- Card 03-->
+          <div class="shadow-lg rounded-lg overflow-hidden">
+            <div
+              class="w-full h-[90vh] bg-cover bg-center flex flex-col justify-center items-center text-center"
+              style="
+                background-image: url('./assets/image/standard_view_room.png');
+              "
+              alt="standard_view Room"
+            >
+              <p
+                class="text-xs md:text-xl lg:text-2xl text-white mb-4 max-w-2xl"
+              >
+                Standard View Room
+              </p>
+              <a
+                href="#"
+                class="bg-[#DFAA5B] text-white px-16 py-3 mt-16 rounded-xl text-2xl hover:bg-yellow-700 transition duration-300 inline-block shadow-lg"
+              >
+                Check Rates
+              </a>
+            </div>
+            </div>
+            
+
+          <!-- Card 04-->
+          <div class="shadow-lg rounded-lg overflow-hidden">
+            <div
+              class="w-full h-[90vh] bg-cover bg-center flex flex-col justify-center items-center text-center"
+              style="
+                background-image: url('./assets/image/deluxe_room.png');
+              "
+              alt="Deluxe Room"
+            >
+              <p
+                class="text-xs md:text-xl lg:text-2xl text-white mb-4 max-w-2xl"
+              >
+                Deluxe Room
+              </p>
+              <a
+                href="#"
+                class="bg-[#DFAA5B] text-white px-16 py-3 mt-16 rounded-xl text-2xl hover:bg-yellow-700 transition duration-300 inline-block shadow-lg"
+              >
+                Check Rates
+              </a>
+            </div>
+            
         </div>
       </section>
+
+      <section>
+        <div class="container mx-auto py-16 px-4 flex justify-center items-center flex-col">
+          <p class="text-4xl font-medium text-center text-brown mb-12">Get a room already!</p>
+          <button class="bg-[#DFAA5B]  text-white px-16 py-3 rounded-xl text-2xl hover:bg-yellow-700 transition duration-300 inline-block shadow-lg"
+              >Book Now</button>
+        </div>
+      </section>
+
+      
     </main>
-  </body>
+
+  
+
+
+<footer class="bg-black text-white text-center">
+    <div class="flex justify-between gap-6 items-start container mx-auto py-8 px-4 first-line:">
+        
+        <div class="flex flex-col items-start space-y-2">
+            <img src="./assets/image/logo_footer.png" alt="logo hotel"> 
+            <p class="font-bold">Bon Hotels Head Office </p>
+            <p>+27 434 344 432</p>
+            <p>info@bonhotels.com</p>
+        </div>
+
+        <nav class="flex flex-col space-y-2 text-left" aria-label="Navegação do Rodapé">
+            <ul>
+                <li><a href="#" >Our Hotels</a></li>
+                <li><a href="#" >Our Conferencing</a></li>
+                <li><a href="#" >Our Company</a></li>
+                <li><a href="#" >Hotel Design</a></li>
+                <li><a href="#" >Careers</a></li>
+            </ul>
+        </nav>
+
+        <form class="flex flex-col items-start space-y-2">
+            <p class="font-bold mb-2">Subcribe for Offers</p>
+            <div class="flex space-x-2">
+                <label for="email-subscribe" class="sr-only">Endereço de Email</label> 
+                <input type="email" id="email-subscribe" placeholder="Email Address" class="p-2 rounded-lg text-black focus:ring-2 focus:ring-[#DFAA5B]">
+                <button type="submit" class="bg-[#DFAA5B] text-white px-4 py-2 rounded-lg hover:bg-yellow-700 transition duration-300">
+                    Subscribe Now
+                </button>
+            </div>
+        </form>
+    </div>
+</footer>
+</body> 
+
 </html>
